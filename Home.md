@@ -1,4 +1,3 @@
-
 # 📱 Contact Manager Wiki
 
 Welcome to the **Contact Manager** Wiki! This comprehensive guide will help you understand, install, use, and contribute to the Contact Manager project.
