@@ -600,7 +600,7 @@ graph TB
 - ✅ Enhanced security features
 - ✅ Improved performance
 
-### Version 1.0.0
+### Version 1.0.0 (Previous)
 - ✅ Basic contact management
 - ✅ Simple UI
 - ✅ Web-only support

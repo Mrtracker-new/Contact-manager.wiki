@@ -120,7 +120,7 @@ yarn --version  # v1.22.0+
 # .env.local
 VITE_APP_VERSION=2.0.0
 VITE_APP_NAME=Contact Manager
-VITE_BUILD_DATE=2024-01-15
+VITE_BUILD_DATE=2025-01-15
 VITE_DEBUG_MODE=true
 
 # Mobile development
@@ -1240,7 +1240,7 @@ class PluginManager {
 // Example plugin
 const BackupPlugin: Plugin = {
   name: 'auto-backup',
-  version: '1.0.0',
+  version: '2.0.0',
   initialize: (app) => {
     // Set up automatic backups
     setInterval(() => {
